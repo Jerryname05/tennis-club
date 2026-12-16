@@ -1,0 +1,1 @@
+import{G as m}from"./Game-B2c0gHpQ.js";const o=new m(document.getElementById("app"),document.getElementById("hud"));o.start();const a=new URLSearchParams(location.search),e=a.get("mode");(e==="ballMachine"||e==="versus")&&o.setMode(e);const t=a.get("room");t&&o.joinRoom(t);
