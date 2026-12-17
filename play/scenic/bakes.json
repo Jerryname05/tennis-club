@@ -1,0 +1,500 @@
+{
+  "cliff": {
+    "preview": {
+      "format": 3,
+      "probe": [
+        0,
+        3,
+        0
+      ],
+      "range": 4.0,
+      "photoVersion": "803ca4f50bd426",
+      "width": 3072,
+      "version": "726e7b0b1017ff",
+      "jpegQuality": 96,
+      "bytes": 4791686
+    },
+    "final": {
+      "format": 3,
+      "probe": [
+        0,
+        3,
+        0
+      ],
+      "range": 4.0,
+      "photoVersion": "803ca4f50bd426",
+      "width": 8192,
+      "version": "320a3f8f47e322",
+      "jpegQuality": 96,
+      "bytes": 7006408,
+      "compact": {
+        "width": 4096,
+        "version": "421030697984e3",
+        "jpegQuality": 96,
+        "bytes": 5135726
+      }
+    },
+    "photo": {
+      "source": "sundowner_overlook",
+      "sunElevation": 27.167,
+      "sunAzimuth": 161.974,
+      "shift": 2456,
+      "skyRange": 6.0,
+      "envRange": 4.0,
+      "calls": 163,
+      "triangles": 785898,
+      "bytes": 1662175,
+      "version": "803ca4f50bd426",
+      "scene": "883ebb74f3e50db8eecb91f85553ff173ebbba35b9dd7b0d559f0635ae1cd092"
+    },
+    "scans": {
+      "calls": 171,
+      "triangles": 793778,
+      "version": "1d066eeea9b487",
+      "bytes": 1063454
+    },
+    "weather": {
+      "sun": {
+        "photo": {
+          "source": "sundowner_overlook",
+          "sunElevation": 27.167,
+          "sunAzimuth": 161.974,
+          "shift": 2456,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1662175,
+          "version": "cb31b1d9f21039",
+          "scene": "a8b95a21647770309257a7405adfb5961e1158672e8cd22137a0dd6cc4ea30a0",
+          "layout": "d22b4e72df6a0e"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "cb31b1d9f21039",
+          "width": 8192,
+          "depth": "v4-final-d22b4e72df6a0e.depth",
+          "version": "7786ad55e48cd2",
+          "jpegQuality": 96,
+          "bytes": 6980577,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-d22b4e72df6a0e.depth",
+            "version": "792488d62f2d4c",
+            "jpegQuality": 96,
+            "bytes": 5127375
+          }
+        }
+      },
+      "rain": {
+        "photo": {
+          "source": "white_cliff_top",
+          "sunElevation": 23.16,
+          "sunAzimuth": 190.02,
+          "shift": 2677,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1636617,
+          "version": "39314a754fb703",
+          "scene": "a8b95a21647770309257a7405adfb5961e1158672e8cd22137a0dd6cc4ea30a0",
+          "layout": "d22b4e72df6a0e"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "39314a754fb703",
+          "width": 8192,
+          "depth": "v4-final-d22b4e72df6a0e.depth",
+          "version": "3c7f562499ad5e",
+          "jpegQuality": 96,
+          "bytes": 6317252,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-d22b4e72df6a0e.depth",
+            "version": "cfab298f156c4d",
+            "jpegQuality": 96,
+            "bytes": 4904005
+          }
+        }
+      },
+      "dusk": {
+        "photo": {
+          "source": "cape_hill",
+          "sunElevation": 4.115,
+          "sunAzimuth": 232.032,
+          "shift": 3248,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1736507,
+          "version": "5edb2cd6ae04a1",
+          "scene": "a8b95a21647770309257a7405adfb5961e1158672e8cd22137a0dd6cc4ea30a0",
+          "layout": "d22b4e72df6a0e"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "5edb2cd6ae04a1",
+          "width": 8192,
+          "depth": "v4-final-d22b4e72df6a0e.depth",
+          "version": "caf6ed094c5b70",
+          "jpegQuality": 96,
+          "bytes": 6773363,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-d22b4e72df6a0e.depth",
+            "version": "c49f343b1b69e3",
+            "jpegQuality": 96,
+            "bytes": 5111833
+          }
+        }
+      }
+    },
+    "layout": "d22b4e72df6a0e"
+  },
+  "alps": {
+    "preview": {
+      "format": 3,
+      "probe": [
+        0,
+        3,
+        0
+      ],
+      "range": 4.0,
+      "photoVersion": "9b99e90a4f7ce9",
+      "width": 3072,
+      "version": "fdd016cd021ed4",
+      "jpegQuality": 96,
+      "bytes": 4037736
+    },
+    "final": {
+      "format": 3,
+      "probe": [
+        0,
+        3,
+        0
+      ],
+      "range": 4.0,
+      "photoVersion": "9b99e90a4f7ce9",
+      "width": 8192,
+      "version": "bfa2fc835136ab",
+      "jpegQuality": 96,
+      "bytes": 5467880,
+      "compact": {
+        "width": 4096,
+        "version": "1e1aff000a90c6",
+        "jpegQuality": 96,
+        "bytes": 4246032
+      }
+    },
+    "photo": {
+      "source": "alps_field",
+      "sunElevation": 42.092,
+      "sunAzimuth": 212.004,
+      "shift": 3025,
+      "skyRange": 6.0,
+      "envRange": 4.0,
+      "calls": 123,
+      "triangles": 789482,
+      "bytes": 1561603,
+      "version": "9b99e90a4f7ce9",
+      "scene": "f9526015e3c23c1c84d5812ebd477729e53fb7ff6acfc6898956f924b493e71b"
+    },
+    "scans": {
+      "calls": 125,
+      "triangles": 797362,
+      "version": "728bfc14692377",
+      "bytes": 802703
+    },
+    "weather": {
+      "sun": {
+        "photo": {
+          "source": "alps_field",
+          "sunElevation": 42.092,
+          "sunAzimuth": 212.004,
+          "shift": 3025,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1654271,
+          "version": "50e3710a81fa71",
+          "scene": "df85bdd1079ede4c9ef506589c8c2f48f175361eaccc1ae8bd741eb8e95aa1c8",
+          "layout": "550863ca68148c"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "50e3710a81fa71",
+          "width": 8192,
+          "depth": "v4-final-550863ca68148c.depth",
+          "version": "92cb35e6ce1fba",
+          "jpegQuality": 96,
+          "bytes": 5585990,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-550863ca68148c.depth",
+            "version": "52b3668896be89",
+            "jpegQuality": 96,
+            "bytes": 4345842
+          }
+        }
+      },
+      "rain": {
+        "photo": {
+          "source": "waterbuck_trail",
+          "sunElevation": 71.241,
+          "sunAzimuth": 217.983,
+          "shift": 3582,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1389284,
+          "version": "6a77c3fb7cd971",
+          "scene": "df85bdd1079ede4c9ef506589c8c2f48f175361eaccc1ae8bd741eb8e95aa1c8",
+          "layout": "550863ca68148c"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "6a77c3fb7cd971",
+          "width": 8192,
+          "depth": "v4-final-550863ca68148c.depth",
+          "version": "e19dadfb2cb4af",
+          "jpegQuality": 96,
+          "bytes": 5020107,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-550863ca68148c.depth",
+            "version": "486d85772b0be7",
+            "jpegQuality": 96,
+            "bytes": 3983536
+          }
+        }
+      },
+      "dusk": {
+        "photo": {
+          "source": "champagne_castle_1",
+          "sunElevation": 26.31,
+          "sunAzimuth": 225.015,
+          "shift": 4233,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1859324,
+          "version": "0b1f7603d8cc8f",
+          "scene": "df85bdd1079ede4c9ef506589c8c2f48f175361eaccc1ae8bd741eb8e95aa1c8",
+          "layout": "550863ca68148c"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "0b1f7603d8cc8f",
+          "width": 8192,
+          "depth": "v4-final-550863ca68148c.depth",
+          "version": "f8589ecbb38f97",
+          "jpegQuality": 96,
+          "bytes": 5640329,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-550863ca68148c.depth",
+            "version": "c57af88432913d",
+            "jpegQuality": 96,
+            "bytes": 4502978
+          }
+        }
+      }
+    },
+    "layout": "550863ca68148c"
+  },
+  "savanna": {
+    "preview": {
+      "format": 3,
+      "probe": [
+        0,
+        3,
+        0
+      ],
+      "range": 4.0,
+      "photoVersion": "1ada03fb4d2f71",
+      "width": 3072,
+      "version": "f7d16473808cd6",
+      "jpegQuality": 96,
+      "bytes": 4821910
+    },
+    "final": {
+      "format": 3,
+      "probe": [
+        0,
+        3,
+        0
+      ],
+      "range": 4.0,
+      "photoVersion": "1ada03fb4d2f71",
+      "width": 8192,
+      "version": "792291ba02f3f9",
+      "jpegQuality": 96,
+      "bytes": 5763756,
+      "compact": {
+        "width": 4096,
+        "version": "622a8d96f9b7ec",
+        "jpegQuality": 96,
+        "bytes": 4933451
+      }
+    },
+    "photo": {
+      "source": "plains_sunset",
+      "sunElevation": 3.367,
+      "sunAzimuth": 220.025,
+      "shift": 3105,
+      "skyRange": 6.0,
+      "envRange": 4.0,
+      "calls": 178,
+      "triangles": 769747,
+      "bytes": 1961560,
+      "version": "1ada03fb4d2f71",
+      "scene": "ec547118240901de979bf5edf58af53f2cdc6d7d75f392b13dba64a8ece35850"
+    },
+    "scans": {
+      "calls": 168,
+      "triangles": 778299,
+      "version": "45de1acbbe6e65",
+      "bytes": 1342727
+    },
+    "weather": {
+      "sun": {
+        "photo": {
+          "source": "rustig_koppie",
+          "sunElevation": 28.276,
+          "sunAzimuth": 199.028,
+          "shift": 2890,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1920478,
+          "version": "f1753d514a371e",
+          "scene": "64289ee794195b8975b325b5bebc06283ff51ffe54a402cced780aad72e190a5",
+          "layout": "ff743bd0287f8f"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "f1753d514a371e",
+          "width": 8192,
+          "depth": "v4-final-ff743bd0287f8f.depth",
+          "version": "3c452ff239ee88",
+          "jpegQuality": 96,
+          "bytes": 5754864,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-ff743bd0287f8f.depth",
+            "version": "cdd8632ea9e6bb",
+            "jpegQuality": 96,
+            "bytes": 4903025
+          }
+        }
+      },
+      "rain": {
+        "photo": {
+          "source": "lenong_1",
+          "sunElevation": 14.762,
+          "sunAzimuth": 265.036,
+          "shift": 3656,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 2062396,
+          "version": "695bebc5c08ae4",
+          "scene": "64289ee794195b8975b325b5bebc06283ff51ffe54a402cced780aad72e190a5",
+          "layout": "ff743bd0287f8f"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "695bebc5c08ae4",
+          "width": 8192,
+          "depth": "v4-final-ff743bd0287f8f.depth",
+          "version": "aee67e588b0290",
+          "jpegQuality": 96,
+          "bytes": 5746666,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-ff743bd0287f8f.depth",
+            "version": "2213ed7c3b58b9",
+            "jpegQuality": 96,
+            "bytes": 5003328
+          }
+        }
+      },
+      "dusk": {
+        "photo": {
+          "source": "plains_sunset",
+          "sunElevation": 3.367,
+          "sunAzimuth": 220.025,
+          "shift": 3105,
+          "skyRange": 6.0,
+          "envRange": 4.0,
+          "bytes": 1961510,
+          "version": "bc025abb40e1d0",
+          "scene": "64289ee794195b8975b325b5bebc06283ff51ffe54a402cced780aad72e190a5",
+          "layout": "ff743bd0287f8f"
+        },
+        "final": {
+          "format": 4,
+          "probe": [
+            0,
+            3,
+            0
+          ],
+          "range": 4.0,
+          "photoVersion": "bc025abb40e1d0",
+          "width": 8192,
+          "depth": "v4-final-ff743bd0287f8f.depth",
+          "version": "cf13d950e12e52",
+          "jpegQuality": 96,
+          "bytes": 5764966,
+          "compact": {
+            "width": 4096,
+            "depth": "v4-final-compact-ff743bd0287f8f.depth",
+            "version": "c60c709bb40778",
+            "jpegQuality": 96,
+            "bytes": 4933966
+          }
+        }
+      }
+    },
+    "layout": "ff743bd0287f8f"
+  }
+}
